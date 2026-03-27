@@ -1,0 +1,21 @@
+# Bỏ qua thư viện rác của Frontend
+**/node_modules/
+**/build/
+**/.pnp.*
+
+# Bỏ qua thư viện rác của Backend (Python/Django)
+**/venv/
+**/__pycache__/
+**/*.pyc
+**/db.sqlite3
+
+# Bỏ qua các file cấu hình nhạy cảm (Mật khẩu, Key)
+**/.env
+**/.env.local
+
+# Bỏ qua file rác của Hệ điều hành
+.DS_Store
+Thumbs.db
+
+Database/minio_data/
+Database/neo4j/*.dump
